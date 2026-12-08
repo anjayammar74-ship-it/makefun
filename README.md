@@ -1,5 +1,9 @@
 # Token Radar — make.fun bounty `token-radar-01`
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/anjayammar74-ship-it/makefun/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/anjayammar74-ship-it/makefun/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A radar for token-less protocols, built on DefiLlama's protocol index.
 $1,325 in total prizes, $1,000 for 1st, 10 paid places.
 Closes **Mon 14 Dec 2026 10:00 UTC (05:00 EST)**. Free to enter.
